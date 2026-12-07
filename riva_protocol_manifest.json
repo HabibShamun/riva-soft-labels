@@ -1,0 +1,25 @@
+{
+  "protocol_version": "1.0",
+  "created_utc": "2026-10-16T13:01:01.346062+00:00",
+  "sha256": {
+    "expanded_index": "b3e4fa372b22559df47f64cf244961493640d66b8f182079cc6b967d04809dd3",
+    "grouped_cv_manifest": "dab4c3b898b6b66567ee3892f00dbb762993d984da90b1d5e7243e5830479e36",
+    "slide_assignments": "f555be7e0e85f91ade32f0f851331161186fa793dda82f0c60eea5642f19fe77",
+    "protocol": "91d0a3ab19331f5d0f470428f1fa0205e22fd57a8a388266ef37f7f2f2dfe253"
+  },
+  "verified_structure": {
+    "expanded_index_rows": 79745,
+    "unique_cells": 15949,
+    "folds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "test_occurrences_per_cell": 1,
+    "slide_group_roles_per_fold": 1,
+    "clean_four_slot_cells_after_duplicate_collapse": 2139,
+    "multi_expert_raw_vote_rows": 17716
+  }
+}
