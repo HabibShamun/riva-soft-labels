@@ -1,10 +1,10 @@
 {
   "protocol_version": "1.1",
-  "created_utc": "2026-12-07T12:00:00+00:00",
+  "created_utc": "2026-12-07T12:45:00+00:00",
   "note": "Recorded before run 3 (clean re-run). The v1.0 hashes are unchanged and copied from experiment/riva_protocol_manifest.json. Hashes are in this sidecar, not inside the amendment, because adding a file's hash to that file changes the hash. Regenerated 2026-12-07 after rewording the amendment text and the notebook introduction; no design or code changes.",
   "sha256": {
     "amendment_v1_1": "2403ea076b977d81941603326ec0a7b3debf495defe2e5a10d0a9eb2eca78e39",
-    "clean_run_notebook": "d6d896a146b65cd79751e5ba3b4b43c0b486292015d484e17483b4e17afc7684",
+    "clean_run_notebook": "ee3722be3fed2359d11bfe0ac92c711f789e854b97dcf904a634249926034779",
     "trace_four_annotator_count_script": "18278a82238aa29130da3692975834dae95539f4cdacb462dbc99d02ce2dca43",
     "protocol_v1_0": "91d0a3ab19331f5d0f470428f1fa0205e22fd57a8a388266ef37f7f2f2dfe253",
     "manifest_v1_0": "6781a0fde81478db502eaa7dce058836646cea88cc7a7468866f04424e797316"
@@ -21,5 +21,14 @@
     "trace_four_annotator_count_script": "revised/scripts/trace_four_annotator_count.py",
     "protocol_v1_0": "experiment/RIVA_FROZEN_EXPERIMENT_PROTOCOL.md",
     "manifest_v1_0": "experiment/riva_protocol_manifest.json"
-  }
+  },
+  "notebook_changes": [
+    {
+      "date": "2026-12-07",
+      "previous_notebook_sha256": "d6d896a146b65cd79751e5ba3b4b43c0b486292015d484e17483b4e17afc7684",
+      "change": "Bug fix in the code-fingerprint cell only. Under papermill (Kaggle Save & Run All) inspect.getsource fails and the old fallback crashed on the dataset class. The fingerprint now hashes compiled code objects. No other code changed.",
+      "models_trained_before_fix": 0,
+      "evidence": "First Kaggle commit stopped at the fingerprint cell after the index and fold-file hash checks passed; the training cell never started."
+    }
+  ]
 }

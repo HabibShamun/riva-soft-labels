@@ -27,8 +27,8 @@ The RIVA images and annotations are not ours. They are available from the origin
 | `experiment/riva_protocol_manifest.json` | `6781a0fde81478db502eaa7dce058836646cea88cc7a7468866f04424e797316` |
 | `experiment/scripts/freeze_riva_protocol.py` | `b29f0af13cafa48d9e9ba5a9263605225046c61e6719edf58d420bb8906b0c07` |
 | `revised/protocol/RIVA_PROTOCOL_AMENDMENT_v1.1.md` | `2403ea076b977d81941603326ec0a7b3debf495defe2e5a10d0a9eb2eca78e39` |
-| `revised/protocol/riva_protocol_manifest_v1.1.json` | `6f153bc48391edcc84168265555d68119c72cebdf0a9cbf245bf7112c322053c` |
-| `revised/notebook/RIVA_v1.1_clean_full_run.ipynb` | `d6d896a146b65cd79751e5ba3b4b43c0b486292015d484e17483b4e17afc7684` |
+| `revised/protocol/riva_protocol_manifest_v1.1.json` | `d87003dbf59b118ce897be76786d3747e1a03342a06409bcd6369bead6226814` |
+| `revised/notebook/RIVA_v1.1_clean_full_run.ipynb` | `ee3722be3fed2359d11bfe0ac92c711f789e854b97dcf904a634249926034779` |
 
 The cell index itself (`riva_cell_crop_index_expanded.csv`) is not included, because it is derived from the RIVA data. Its frozen hash is `b3e4fa372b22559df47f64cf244961493640d66b8f182079cc6b967d04809dd3`. The notebook checks this hash before it trains anything.
 
@@ -45,6 +45,8 @@ sha256sum experiment/RIVA_FROZEN_EXPERIMENT_PROTOCOL.md experiment/riva_protocol
 On macOS, use `shasum -a 256` instead of `sha256sum`. On Windows: `certutil -hashfile <file> SHA256`.
 
 If a hash doesn't match on Windows, git may have converted the line endings. Clone with `git -c core.autocrlf=false clone ...` and check again.
+
+On 2026-12-07 we fixed a bug in the notebook's code-fingerprint cell. The first Kaggle run stopped at that cell, after the hash checks and before any model was trained. The fix is recorded in `riva_protocol_manifest_v1.1.json`, together with the previous notebook hash.
 
 The commit date of this snapshot is the timestamp for the plan. Any later change to these files needs a new amendment (v1.2). These files are not edited in place.
 
